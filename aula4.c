@@ -7,7 +7,7 @@ int main() {
     scanf("%d", &a);
 
     printf("Digite o segundo número: ");
-    scanf("%d", b);
+    scanf("%d", &b);
 
     soma = a + b;
 
